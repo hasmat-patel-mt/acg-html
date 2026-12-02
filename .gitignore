@@ -1,0 +1,9 @@
+# Unlicensed or generated font files: never commit
+assets/fonts/Avenir*
+assets/fonts/demo.html
+assets/fonts/stylesheet.css
+
+# OS and editor files
+Thumbs.db
+.DS_Store
+.claude/
